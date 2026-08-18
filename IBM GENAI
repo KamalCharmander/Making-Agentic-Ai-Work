@@ -1,0 +1,31 @@
+**Course Progress Summary**
+
+* **AI & Machine Learning Foundations:** Explored core paradigms across Supervised, Unsupervised, and Semi-Supervised learning, highlighting the shift toward Deep Learning with neural networks.
+* **Foundation Models & LLMs:** Understood pre-training on massive unlabeled data using self-supervised learning, followed by fine-tuning for downstream NLP and computer vision tasks.
+* **Embeddings & Vector Spaces:** Learned how tokenized words are converted into multi-dimensional numerical feature vectors normalized via Softmax to capture semantic relationships.
+* **Transformer Architecture:**
+* **Encoder:** Translates input text into contextual representations using multi-head self-attention.
+* **Decoder:** Generates output autoregressively using masked self-attention and cross-attention mechanisms.
+
+
+* **Ethical AI & Risks:** Reviewed critical governance challenges including bias, fairness, privacy, and hallucinations.
+
+---
+
+🚀 **Excited to share my latest learning milestone in Generative AI!** 🤖✨
+
+I've been diving deep into the core mechanics powering modern artificial intelligence through the **[Introduction to Generative AI](https://alm.ibm.com/ibm-skillsbuildadult/trainingId/course:4058859/trainingInstanceId/course:4058859_4630654/en-US)** course on IBM SkillsBuild.
+
+Here are the key takeaways from the journey so far:
+
+🧠 **Foundation Models & LLMs:** Pre-training large models on massive unlabeled datasets creates a powerful base that can be fine-tuned for specialized downstream tasks across NLP and Computer Vision.
+
+🔢 **Embeddings & Vector Spaces:** Transforming raw tokens into numerical feature vectors enables models to capture rich semantic meaning and contextual proximity.
+
+⚙️ **Transformer Architecture:** Understanding the interplay between Encoders (capturing contextual relationships via Multi-Head Self-Attention) and Decoders (autoregressive generation with Masked Attention).
+
+⚖️ **Responsible AI:** Scaling these architectures requires addressing critical challenges like bias, model hallucination, fairness, and data privacy.
+
+Next stop: hands-on exploration with **watsonx.ai Prompt Lab**! 💻🔍
+
+#GenerativeAI #ArtificialIntelligence #MachineLearning #DeepLearning #LLMs #Transformers #TechLearning #ContinuousLearning #IBMSkillsBuild
